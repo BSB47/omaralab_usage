@@ -1,0 +1,30 @@
+###############################################################################
+#                  Welcome to the NCI National Facility!                      #
+#      This service is for authorised clients only. It is a criminal          #
+#      offence to:                                                            #
+#                - Obtain access to data without permission                   #
+#                - Damage, delete, alter or insert data without permission    #
+#      Use of this system requires acceptance of the Conditions of Use        #
+#      published at http://nci.org.au/users/nci-terms-and-conditions-access   #
+###############################################################################
+|         gadi.nci.org.au - 260,760 processor InfiniBand x86_64 cluster       | 
+===============================================================================
+
+Dec 25 2026 - Jan 3 2027 End of Year University Closure
+   NCI systems will operate normally across the Christmas-New Year period
+   (25 December 2026 – 3 January 2027). NCI staff will not work during this
+   period, and user support will not be available. Support requests
+   received during the holiday period will be addressed as soon as possible
+   from 4 January 2027.
+
+===============================================================================
+
+-------------------------  GADI IS CURRENTLY OFFLINE  -------------------------
+
+===============================================================================
+
+Unfortunately, all of Gadi's login nodes are currently offline. NCI Staff will
+investigate as soon as possible after the holiday period.
+
+===============================================================================
+yf2701@gadi.nci.org.au: Permission denied (publickey).
